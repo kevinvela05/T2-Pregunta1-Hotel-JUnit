@@ -20,4 +20,10 @@ class RegistroHabitacionTest {
         assertEquals("Recuerde que el nombre del cliente debe contener al menos cuatro caracteres", resultado);
     }
 
+    @Test
+    void test3_fechaNoMayorAHoy() {
+        String resultado = registro.registrar("201", "Kevin Marquina", LocalDate.now());
+        assertEquals("Debe ingresar una fecha valida", resultado);
+    }
+
 }
