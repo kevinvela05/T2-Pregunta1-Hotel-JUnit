@@ -14,5 +14,10 @@ class RegistroHabitacionTest {
         assertEquals("Ingrese una habitación valida", resultado);
     }
 
+    @Test
+    void test2_nombreCorto() {
+        String resultado = registro.registrar("101", "Ana", LocalDate.now().plusDays(1));
+        assertEquals("Recuerde que el nombre del cliente debe contener al menos cuatro caracteres", resultado);
+    }
 
 }
