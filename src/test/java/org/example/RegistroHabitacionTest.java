@@ -26,4 +26,10 @@ class RegistroHabitacionTest {
         assertEquals("Debe ingresar una fecha valida", resultado);
     }
 
+    @Test
+    void test4_registroExitoso() {
+        String resultado = registro.registrar("302", "Kevin Marquina", LocalDate.now().plusDays(2));
+        assertEquals("El registro ha sido exitoso", resultado);
+    }
+
 }
