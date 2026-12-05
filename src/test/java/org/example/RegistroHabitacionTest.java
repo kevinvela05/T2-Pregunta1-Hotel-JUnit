@@ -32,4 +32,9 @@ class RegistroHabitacionTest {
         assertEquals("El registro ha sido exitoso", resultado);
     }
 
+    @Test
+    void test5_camposEnBlanco() {
+        String resultado = registro.registrar("", "", null);
+        assertEquals("Debe ingresar los datos requeridos", resultado);
+    }
 }
