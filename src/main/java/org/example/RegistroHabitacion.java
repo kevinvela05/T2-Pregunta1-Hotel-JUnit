@@ -8,6 +8,9 @@ public class RegistroHabitacion {
         if (!numeroHabitacion.matches("[123][0-9][0-9]")) {
             return "Ingrese una habitación valida";
         }
+        if (nombreCliente.chars().filter(Character::isLetter).count() < 4) {
+            return "Recuerde que el nombre del cliente debe contener al menos cuatro caracteres";
+        }
         return null;
     }
 }
